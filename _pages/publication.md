@@ -20,12 +20,12 @@ permalink: /publications/
 <ol class="publications">
   <li>
     Kousei Otsuka, Yusuke Suzuki, Mayu Fujita, <strong><u>Shodai Kurasaki</u></strong>, Ryota Mori, Akira Kanaoka, Toshihiro Daito, Tetsushi Oki., 
-    “Deconstructing Extended Reality Attacks: Deriving Common Attack Primitives and Analyzing Their Feasibility,” IEEE COMPSAC 2026, 2026.
+    “Deconstructing Extended Reality Attacks: Deriving Common Attack Primitives and Analyzing Their Feasibility,” IEEE COMPSAC 2026, 2026. (Refereed)
   </li>
 
   <li>
     Hina Terou, <strong><u>Shodai Kurasaki</u></strong>, Akira Kanaoka., 
-    “Towards Low-Latency E2EE for Spatial Communication: Requirements and Empirical Evaluation in VR Environments,” IEEE COMPSAC 2026, 2026.
+    “Towards Low-Latency E2EE for Spatial Communication: Requirements and Empirical Evaluation in VR Environments,” IEEE COMPSAC 2026, 2026. (Refereed)
   </li>
 
   <li>
@@ -39,16 +39,6 @@ permalink: /publications/
   </li>
 
   <li>
-    <strong><u>Shodai Kurasaki</u></strong>, Akira Kanaoka., 
-    “Image Movement Attacks on Optical See-Through HMD: Covert Gaze Manipulation and Privacy Risks in AR/MR Systems,” SOUPS 2025, 2025. (Poster, Refereed)
-  </li>
-
-  <li>
-    Mayu Fujita, <strong><u>Shodai Kurasaki</u></strong>, Akira Kanaoka., 
-    “Investigating 3D Object Spoofing on Fundamental and Custom Objects in Virtual Reality,” SOUPS 2025, 2025. (Poster, Refereed)
-  </li>
-  
-  <li>
     <strong><u>Shodai Kurasaki</u></strong>, Akira Kanaoka.,  
     “Image Movement Attacks on Optical See-Through HMD: Covert Gaze Manipulation and Privacy Risks in AR/MR Systems,”  
     The 3rd Annual IEEE International Conference on Metaverse Computing, Networking, and Applications (IEEE Metacom 2025), 2025. (Refereed)
@@ -57,13 +47,13 @@ permalink: /publications/
   <li>
     <strong><u>Shodai Kurasaki</u></strong>, Akira Kanaoka.,  
     “Image Movement Attacks on Optical See-Through HMD: Covert Gaze Manipulation and Privacy Risks in AR/MR Systems,”  
-    Sysposium on Usable Privacy and Security (SOUPS2025), 2025. (Poster, Refereed)
+    Symposium on Usable Privacy and Security (SOUPS2025), 2025. (Poster, Refereed)
   </li>
 
   <li>
     Mayu Fujita, <strong><u>Shodai Kurasaki</u></strong>, Akira Kanaoka.,  
     “Investigating 3D Object Spoofing on Fundamental and Custom Objects in Virtual Reality,”  
-    Sysposium on Usable Privacy and Security (SOUPS2025), 2025. (Poster, Refereed)
+    Symposium on Usable Privacy and Security (SOUPS2025), 2025. (Poster, Refereed)
   </li>
 
   <li>
@@ -96,6 +86,30 @@ permalink: /publications/
 <h2>Domestic Conferences</h2>
 
 <ol class="publications">
+  <li>
+    <strong><u>倉﨑 翔大</u></strong>, 金岡 晃.,  
+    “VRセキュリティ・プライバシーに対するユーザー認識の反復横断調査,”  
+    コンピュータセキュリティシンポジウム2026 (CSS2026), 2026.
+  </li>
+
+  <li>
+    Mayu Fujita, Kousei Otsuka, <strong><u>Shodai Kurasaki</u></strong>, Akira Kanaoka.,  
+    “Recognizing 3D Object Spoofing in Virtual Reality: Confidence and Repeated Exposure,”  
+    コンピュータセキュリティシンポジウム2026 (CSS2026), 2026.
+  </li>
+
+  <li>
+    手老 陽南, <strong><u>倉﨑 翔大</u></strong>, 金岡 晃, 酒見 由美, 菅野 哲, 五十部 孝典.,  
+    “VR/AR向けエンドツーエンド暗号化の低遅延性評価：MLSと低遅延の暗号学的置換Areionを用いた実機測定,”  
+    コンピュータセキュリティシンポジウム2026 (CSS2026), 2026.
+  </li>
+
+  <li>
+    秋山 晃誠, 清水 友哉, 齊木 輝, 大塚 航世, <strong><u>倉﨑 翔大</u></strong>, 金岡 晃.,  
+    “視覚特性を用いてXRヘッドセットの外カメラ映像の不正取得を防止する手法の提案と試作,”  
+    コンピュータセキュリティシンポジウム2026 (CSS2026), 2026. (デモンストレーション発表)
+  </li>
+
   <li>
     藤田 真由, <strong><u>倉﨑 翔大</u></strong>, 金岡 晃.,  
     “Can Users Distinguish Spoofed 3D Objects in Virtual Reality? Experimental Analysis of User Perception,”  
@@ -212,19 +226,19 @@ permalink: /publications/
   <li>
     大塚 航世, 藤田 真由, <strong><u>倉﨑 翔大</u></strong>, 金岡 晃.,  
     エシカルプラクティス賞,  
-    コンピュータセキュリティシンポジウム2025 (CSS2025), 2025.　
+    コンピュータセキュリティシンポジウム2025 (CSS2025), 2025.
   </li>
 
   <li>
     藤田 真由, 清水 友哉, 手老 陽南, 大塚 航世, <strong><u>倉﨑 翔大</u></strong>, 金岡 晃.,  
     最優秀デモンストレーション賞,  
-    コンピュータセキュリティシンポジウム2025 (CSS2025), 2025.　
+    コンピュータセキュリティシンポジウム2025 (CSS2025), 2025.
   </li>
   
   <li>
     大塚 航世, 藤田 真由, <strong><u>倉﨑 翔大</u></strong>, 手老 陽南, 金岡 晃.,  
     最優秀デモンストレーション賞,  
-    コンピュータセキュリティシンポジウム2024 (CSS2024), 2024.　
+    コンピュータセキュリティシンポジウム2024 (CSS2024), 2024.
   </li>
 
   <li>
@@ -246,7 +260,7 @@ permalink: /publications/
 <ol class="publications">
   <li>
     <strong><u>倉﨑 翔大</u></strong>.,  
-    "透過型HMDにおける映像移動が及ぼす影響とリスクの研究,"  
+    “透過型HMDにおける映像移動が及ぼす影響とリスクの研究,”  
     2023年度JST AIPチャレンジプログラム, 2023/06 - 2024/03.
   </li>
 </ol>
