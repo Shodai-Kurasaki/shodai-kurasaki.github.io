@@ -5,5 +5,7 @@ main:
 #    url: /categories/
 #  - title: "Tags"
 #    url: /tags/
+  - title: "News"
+    url: /news/
   - title: "Publications"
     url: /publications/
