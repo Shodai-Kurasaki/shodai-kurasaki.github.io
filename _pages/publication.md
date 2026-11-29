@@ -19,7 +19,13 @@ permalink: /publications/
 
 <ol class="publications">
   <li>
-    Kousei Otsuka, Yusuke Suzuki, Mayu Fujita, <strong><u>Shodai Kurasaki</u></strong>, Ryota Mori, Akira Kanaoka, Toshihiro Daito, Tetsushi Oki., 
+    Kousei Otsuka, <strong><u>Shodai Kurasaki</u></strong>, Mayu Fujita, Akira Kanaoka.,  
+    ““Was That Real?” Understanding How Users Interpret Anomalous Spatial Audio in Virtual Reality,”  
+    International Conference on Metaverse Computing, Networking and Applications (MetaCom 2026), 2026. (Refereed)
+  </li>
+
+  <li>
+    Kousei Otsuka, Yusuke Suzuki, Mayu Fujita, <strong><u>Shodai Kurasaki</u></strong>, Ryota Mori, Akira Kanaoka, Toshihiro Ohigashi, Tetsushi Ohki., 
     “Deconstructing Extended Reality Attacks: Deriving Common Attack Primitives and Analyzing Their Feasibility,” IEEE COMPSAC 2026, 2026. (Refereed)
   </li>
 
@@ -40,7 +46,7 @@ permalink: /publications/
 
   <li>
     <strong><u>Shodai Kurasaki</u></strong>, Akira Kanaoka.,  
-    “Image Movement Attacks on Optical See-Through HMD: Covert Gaze Manipulation and Privacy Risks in AR/MR Systems,”  
+    “Image Movement Attacks on Optical See-Through HMDs: Covert Gaze Manipulation and Privacy Risks in AR/MR Systems,”  
     The 3rd Annual IEEE International Conference on Metaverse Computing, Networking, and Applications (IEEE Metacom 2025), 2025. (Refereed)
   </li>
 
@@ -64,13 +70,13 @@ permalink: /publications/
 
   <li>
     <strong><u>Shodai Kurasaki</u></strong>, Akira Kanaoka.,  
-    “Image Movement Attacks on Optical See-Through HMD: Covert Gaze Manipulation and Privacy Risks in AR/MR Systems,”  
+    “Effects and Risks of Unexpected Image Movement in Optical See-Through HMD,”  
     19th Asia Joint Conference on Information Security (AsiaJCIS2024), 2024. (Poster, Refereed)
   </li>
 
   <li>
     Mayu Fujita, <strong><u>Shodai Kurasaki</u></strong>, Akira Kanaoka.,  
-    “Securing Cross Reality: Unraveling the Risk of 3D Object Disguise on Head Mount Display,”  
+    “Securing Cross Reality: Unraveling the Risks of 3D Object Disguise on Head Mount Display,”  
     IoT '23: Proceedings of the 13th International Conference on the Internet of Things, pp.281-286, 2023. (Refereed)
   </li>
 
@@ -129,7 +135,7 @@ permalink: /publications/
   </li>
 
   <li>
-    大塚 航世, 藤田 真由, <strong><u>倉﨑 翔大</u></strong>, 金岡 晃.,
+    大塚 航世, <strong><u>倉﨑 翔大</u></strong>, 藤田 真由, 金岡 晃.,
     “VRにおける視点操作攻撃：空間音響を悪用した攻撃の実証と考察,”  
     コンピュータセキュリティシンポジウム2025 (CSS2025), 2025.
   </li>
@@ -214,7 +220,7 @@ permalink: /publications/
 
   <li>
     <strong><u>倉﨑 翔大</u></strong>, 金岡 晃.,  
-    “辞書攻撃における国や地域のパスワード特性分析,”  
+    “国や地域によるパスワード特性の差異分析,”  
     情報処理学会第84回全国大会, 2022.
   </li>
 </ol>
@@ -224,8 +230,32 @@ permalink: /publications/
 
 <ol class="publications">
   <li>
-    大塚 航世, 藤田 真由, <strong><u>倉﨑 翔大</u></strong>, 金岡 晃.,  
+    Kousei Otsuka, <strong><u>Shodai Kurasaki</u></strong>, Mayu Fujita, Akira Kanaoka.,  
+    Best Paper Award,  
+    International Conference on Metaverse Computing, Networking and Applications (MetaCom 2026), 2026.
+  </li>
+
+  <li>
+    <strong><u>倉﨑 翔大</u></strong>, 金岡 晃.,  
+    学生論文賞,  
+    コンピュータセキュリティシンポジウム2026 (CSS2026), 2026.
+  </li>
+
+  <li>
+    秋山 晃誠, 清水 友哉, 齊木 輝, 大塚 航世, <strong><u>倉﨑 翔大</u></strong>, 金岡 晃.,  
+    最優秀デモ&ポスター賞,  
+    コンピュータセキュリティシンポジウム2026 (CSS2026), 2026.
+  </li>
+
+  <li>
+    大塚 航世, <strong><u>倉﨑 翔大</u></strong>, 藤田 真由, 金岡 晃.,  
     エシカルプラクティス賞,  
+    コンピュータセキュリティシンポジウム2025 (CSS2025), 2025.
+  </li>
+
+  <li>
+    大塚 航世, <strong><u>倉﨑 翔大</u></strong>, 藤田 真由, 金岡 晃.,  
+    コンセプト研究賞,  
     コンピュータセキュリティシンポジウム2025 (CSS2025), 2025.
   </li>
 
